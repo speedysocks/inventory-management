@@ -230,6 +230,8 @@ export default {
 }
 
 .page-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
   margin-bottom: 0.25rem;
 }
 
@@ -259,6 +261,7 @@ export default {
   display: flex;
   align-items: center;
   min-width: 300px;
+  margin-bottom: 1rem;
 }
 
 .search-icon {
@@ -319,9 +322,9 @@ export default {
 
 .loading,
 .error {
-  padding: 2rem;
+  padding: 3rem;
   text-align: center;
-  color: #64748b;
+  color: #94a3b8;
 }
 
 .error {
@@ -335,5 +338,22 @@ export default {
 
 .clickable-row:hover {
   background: #eff6ff !important;
+}
+
+.table-container {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.625rem;
 }
 </style>

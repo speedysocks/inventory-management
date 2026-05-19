@@ -276,4 +276,46 @@ export default {
   font-size: 0.813rem;
   color: #64748b;
 }
+
+/* Fix 1: Page title */
+.page-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Fix 2: Stats row / order status cards grid */
+.stats-grid {
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  margin-bottom: 1.5rem;
+  display: grid;
+}
+
+/* Fix 3: Individual stat card */
+.stat-card {
+  padding: 1.25rem;
+  border-radius: 10px;
+}
+
+/* Fix 4: Orders table wrapper */
+.table-container {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Fix 5: th override */
+.orders-table th {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+/* Fix 6: Loading / empty states */
+.loading,
+.error {
+  padding: 3rem;
+  text-align: center;
+  color: #94a3b8;
+}
 </style>

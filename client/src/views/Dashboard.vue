@@ -727,11 +727,21 @@ export default {
 </script>
 
 <style scoped>
+.dashboard {
+  padding: 0;
+}
+
 .page-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 1rem;
+}
+
+.page-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.375rem;
 }
 
 .header-meta {
@@ -744,17 +754,17 @@ export default {
 }
 
 .section-title {
-  font-size: 1rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  color: #475569;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  color: #64748b;
   margin-bottom: 1rem;
 }
 
 .kpi-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 1rem;
 }
 
@@ -1267,5 +1277,19 @@ export default {
   background: #475569;
   transform: translateY(-1px);
   box-shadow: 0 2px 4px rgba(100, 116, 139, 0.3);
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 1rem;
+}
+
+.loading,
+.error {
+  padding: 3rem;
+  text-align: center;
+  color: #94a3b8;
 }
 </style>
