@@ -334,10 +334,10 @@ export default {
 }
 
 .card-title {
-  font-size: 1.25rem;
+  font-size: 1rem;
   font-weight: 600;
   color: #0f172a;
-  margin: 0;
+  margin-bottom: 1rem;
 }
 
 .reports-table {
@@ -350,6 +350,9 @@ export default {
   padding: 0.75rem;
   text-align: left;
   font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   color: #64748b;
   border-bottom: 2px solid #e2e8f0;
 }
@@ -369,6 +372,7 @@ export default {
 }
 
 .bar-chart {
+  margin-top: 1rem;
   display: flex;
   align-items: flex-end;
   justify-content: space-around;
@@ -475,7 +479,7 @@ export default {
 .loading {
   text-align: center;
   padding: 3rem;
-  color: #64748b;
+  color: #94a3b8;
 }
 
 .error {
@@ -484,5 +488,10 @@ export default {
   padding: 1rem;
   border-radius: 8px;
   margin: 1rem 0;
+}
+
+.page-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 </style>

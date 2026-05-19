@@ -226,16 +226,16 @@ export default {
 <style scoped>
 .demand-trend-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 .trend-card {
   background: white;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
-  padding: 1.5rem;
+  padding: 1.25rem;
   transition: all 0.2s ease;
 }
 
@@ -365,5 +365,28 @@ export default {
   font-style: italic;
   text-align: center;
   padding: 0.5rem;
+}
+
+.page-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.table-container {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.loading {
+  padding: 3rem;
+  text-align: center;
+  color: #94a3b8;
 }
 </style>

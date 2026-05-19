@@ -514,7 +514,7 @@ export default {
 }
 
 .chart-card {
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.5rem;
 }
 
 .chart-legend {
@@ -545,9 +545,9 @@ export default {
 
 .stats-grid-finance {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
-  margin-bottom: 2rem;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-bottom: 1.5rem;
 }
 
 .revenue-card {
@@ -790,7 +790,7 @@ export default {
   text-align: left;
   padding: 0.625rem 0.75rem;
   font-weight: 600;
-  color: #475569;
+  color: #64748b;
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -848,5 +848,27 @@ export default {
 
 .text-right {
   text-align: right;
+}
+
+/* Fix 1: Page title */
+.page-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Fix 4: Section headings / card titles */
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 1rem;
+}
+
+/* Fix 6: Loading / empty states */
+.loading,
+.error {
+  padding: 3rem;
+  text-align: center;
+  color: #94a3b8;
 }
 </style>
